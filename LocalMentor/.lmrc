@@ -1,0 +1,7 @@
+{
+  "name": "test-project-2",
+  "base_model": "Qwen2.5-1.5B-Instruct-GGUF",
+  "training_method": "lora",
+  "hardware_profile": ".lm/hardware_profile.json",
+  "last_manifest": ".lm/manifest.json"
+}

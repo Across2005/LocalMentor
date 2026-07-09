@@ -1,0 +1,23 @@
+{
+  "name": "local-mentor",
+  "version": "1.0.0",
+  "description": "Local-Mentor: a terminal-based local small-model training assistant",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/shared && npm run build -w packages/core && npm run build -w packages/autodl && npm run build -w packages/cli",
+    "dev:cli": "npm run dev --workspace=packages/cli",
+    "lint": "tsc --noEmit",
+    "setup:python": "bash scripts/setup_python_env.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
